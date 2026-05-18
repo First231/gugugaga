@@ -9,7 +9,7 @@ st.caption("Web App AI รองรับการจำประวัติก
 
 # 2. ตรวจสอบการใส่ API Key (ดึงจาก Environment Variable เพื่อความปลอดภัย)
 # แนะนำให้ขอฟรีจาก Google AI Studio
-api_key = st.sidebar.text_input("AIzaSyAru9DCoS7y4K-aNqZf_LNTnbgwHsiXs5M", type="password")
+api_key = st.sidebar.text_input("ใส่ api key ของคุณที่นี่", type="password")
 
 if not api_key:
     st.info("กรุณาใส่ API Key ที่แถบด้านซ้ายเพื่อเริ่มต้นใช้งาน", icon="🗝️")
