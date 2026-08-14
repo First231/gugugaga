@@ -91,7 +91,7 @@ if user_input := st.chat_input("พิมพ์ข้อความเพื่
         try:
             # เรียกใช้โมเดลรุ่นใหม่ล่าสุดผ่าน client.models.generate_content_stream
             response_stream = client.models.generate_content_stream(
-                model='gemini-2.0-flash',
+                model='gemini-1.5-flash',
                 contents=api_contents
             )
 
